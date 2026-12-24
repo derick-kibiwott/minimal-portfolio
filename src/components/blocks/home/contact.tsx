@@ -22,7 +22,7 @@ export function Contact() {
             <p className="max-w-sm leading-7 text-muted-foreground">
               Have a project in mind or just want to say hello? My inbox is open.
             </p>
-            <Button size="lg" nativeButton={false} render={<a rel="noreferrer noopener" target="_blank" href="mailto:you@example.com" />}>
+            <Button size="lg" nativeButton={false} render={<a rel="noreferrer noopener" target="_blank" href="https://wa.me/254705676454" />}>
               <FaWhatsapp className="size-5" />
               Whatsapp Me
             </Button>

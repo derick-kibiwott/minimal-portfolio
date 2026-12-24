@@ -1,11 +1,7 @@
-import { ArrowUpRight, Mail } from "lucide-react";
-import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
+import { socials } from "@/data/site";
+import { ArrowUpRight } from "lucide-react";
 
-const socials = [
-  { href: "https://github.com/derick-kibiwott", label: "GitHub", icon: FaGithub },
-  { href: "https://www.linkedin.com/in/derick-kibiwott/", label: "LinkedIn", icon: FaLinkedinIn },
-  { href: "mailto:kibiwottderick@gmail.com", label: "Email", icon: Mail, internal: true },
-];
+
 
 export function SocialLinks() {
   return (

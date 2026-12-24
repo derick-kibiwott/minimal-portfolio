@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button";
 import { GridRow } from "@/components/grid-row";
 import { SocialLinks } from "./social-links";
 import { TextMorph } from "@/components/text-morph";
-import Image from "next/image";
 
 export function Hero() {
   return (

@@ -17,6 +17,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { SwitcherButton } from "@/components/ui/switcher-button";
+import { Logo } from "@/components/logo";
 
 const links = [
   { href: "#about", label: "About" },
@@ -61,8 +62,9 @@ export function Navbar() {
         <nav className="flex h-14 items-center justify-between gap-3 px-4 sm:px-[clamp(2.5rem,4vw,3rem)]">
           <Link
             href="/"
-            className="truncate font-mono text-sm font-medium tracking-tight"
+            className="truncate font-mono text-sm font-medium tracking-tight flex gap-1 items-center"
           >
+            <Logo className="size-8"/>
             Derick Kibiwott
           </Link>
 

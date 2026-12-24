@@ -40,14 +40,17 @@ export function Projects() {
             />
 
             <ul className="relative grid gap-px sm:grid-cols-2">
-              {projects.map(({ title, description, tags, href }) => (
+              {projects.map(({ title, description, tags, icon: Icon, href }) => (
                 <li key={title} className="bg-background sm:last:odd:col-span-2">
                   <a
                     href={href}
                     className="group flex h-full flex-col gap-3 p-4 sm:p-6"
                   >
                     <div className="flex items-center justify-between">
-                      <h3 className="font-medium">{title}</h3>
+                      <div className="flex gap-2">
+                        <Icon />
+                        <h3 className="font-medium">{title}</h3>
+                      </div>
                       <ArrowUpRight className="size-4 text-muted-foreground transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary" />
                     </div>
                     <p className="text-sm leading-6 text-muted-foreground">

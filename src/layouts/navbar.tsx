@@ -39,7 +39,7 @@ function ContactButton({
         <ArrowUpRight className="transition-transform group-hover/button:rotate-45" />
       }
       nativeButton={false}
-      render={<Link href="#" onClick={onClick} />}
+      render={<Link rel="noreferrer noopener" target="_blank" href="https://wa.me/254705676454" onClick={onClick} />}
     >
       Contact me
     </SwitcherButton>

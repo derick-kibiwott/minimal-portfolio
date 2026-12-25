@@ -44,6 +44,8 @@ export function Projects() {
               {projects.map(({ title, description, tags, icon: Icon, href }) => (
                 <li key={title} className="bg-background/95 backdrop-blur-sm sm:last:odd:col-span-2">
                   <a
+                    rel="noopener noreferrer"
+                    target="_blank"
                     href={href}
                     className="group flex h-full flex-col gap-3 p-4 sm:p-6"
                   >

@@ -54,7 +54,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <InlineScript html={themeScript} />
       </head>
-      <body className="flex min-h-dvh flex-col">
+      <body className="flex min-h-dvh flex-col container mx-auto">
         <TooltipProvider>
           <Navbar />
           <main className="flex flex-1 flex-col">{children}</main>
